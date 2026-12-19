@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NTTD: Nine Tapz Till Death · Yomi Yokai</title>
+<meta name="description" content="NTTD is a 1v1 tapping fighter for Android by Yomi Yokai. Tap nine boxes in order, draw spells, land the finisher.">
+<meta property="og:title" content="NTTD: Nine Tapz Till Death">
+<meta property="og:description" content="A 1v1 tapping fighter for Android. Tap nine boxes in order, draw spells, land the finisher.">
+<meta property="og:image" content="https://yomiyokai.com/icon.png">
+<meta name="theme-color" content="#0e0c1a">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="mark" href="./"><i></i>Yomi Yokai</a>
+  <nav class="nav" aria-label="Site"><a class="wide" href="#play">Play</a><a class="wide" href="#test">Testing</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1 class="title"><span>Nine Tapz</span><span>Till Death</span></h1>
+      <p class="tagline">You never really know someone until you fight them.</p>
+      <p class="lede">A 1v1 tapping fighter for Android. Break their boxes, draw your spells, win the Nine Count, land the finisher.</p>
+      <div class="cta">
+        <a class="btn" id="playWeb" href="play/">Play in your browser</a>
+        <a class="btn" id="playTest" href="#test">Test it on Google Play</a>
+        <a class="btn alt" href="https://yomiyokai.itch.io/nttd" rel="noopener">Play on itch.io</a>
+        <a class="btn alt" href="https://discord.gg/HuXFx2wzc4" rel="noopener">Join the Discord</a>
+        <span class="note" id="webNote">The browser version is a taster: fight the CPU or learn the Siege, one fight at a time, with your progress kept in that browser only. Free test build for Android. Online play is for 13 and over.</span>
+      </div>
+    </div>
+    <div class="count" id="count">
+      <div class="lane cpu" aria-hidden="true"><span class="who">CPU · <b id="lvlName">Level 1 · Easy</b></span><span class="pips" id="cpuPips"></span></div>
+      <div class="grid" id="grid" aria-label="Tap the boxes from 1 to 9"></div>
+      <div class="lane you" aria-hidden="true"><span class="who">You</span><span class="pips" id="youPips"></span></div>
+      <p id="countMsg" aria-live="polite">Race the CPU: tap 1 to start, then 2 to 9.</p>
+      <p class="best" id="countBest"></p>
+    </div>
+  </section>
+
+  <section class="band" id="play">
+    <div class="wrap">
+      <h2>How a fight goes</h2>
+      <ol class="acts">
+        <li><h3>Break their grid</h3><p>Tap boxes to break through their defences. Break them in number order to build a chain.</p></li>
+        <li><h3>Win the Nine Count</h3><p>Race your rival through 1 to 9, or 9 to 1. Win it to earn a finisher.</p></li>
+        <li><h3>Draw the finisher</h3><p>Trace a sigil to crack their Core and go for the K.O. If their Core survives, race again.</p></li>
+      </ol>
+      <div class="lead first">
+        <figure class="reel">
+          <video src="finish.mp4" poster="finish.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The end of a real fight: the Nine Count race, the Final Sigil drawn, and the Creation Crush K.O."></video>
+          <figcaption>A real fight’s last Nine Count: race through the numbers, draw the Final Sigil, land the Creation Crush K.O.</figcaption>
+        </figure>
+        <div class="leadcta">
+          <p>Try it now: fight the CPU in your browser, no install.</p>
+          <a class="btn" href="play/">Play in your browser</a>
+          <a class="btn alt" href="https://yomiyokai.itch.io/nttd" rel="noopener">Play the full game on itch.io</a>
+          <a class="btn alt" href="#test">Get it for Android</a>
+        </div>
+      </div>
+      <h2 class="sub">There's more in every fight</h2>
+      <div class="lead">
+        <figure class="reel">
+          <video src="spells.mp4" poster="spells.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Drawing spells on the grid: a W casts Water, a zigzag Fire, an arch Air, a circle Earth, an L Life and an e Aether"></video>
+          <figcaption>Draw a W for Water, a zigzag for Fire, an arch for Air, a circle for Earth, an L for Life and an e for Aether.</figcaption>
+        </figure>
+        <ul class="more">
+          <li><b>Draw spells.</b> Fire, Water, Air, Earth, Life and Aether are shapes you draw. Cast two or three in a row to fuse them.</li>
+          <li><b>Guard and parry.</b> Hold two fingers to Guard. Time it and their fusion flies back at them.</li>
+          <li><b>Light NTTD.</b> Earn all four letters and every tap hits harder.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="fortress">
+    <div class="wrap">
+      <h2>Between fights</h2>
+      <div class="lead">
+        <figure class="reel">
+          <video src="fortress.mp4" poster="fortress.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Your Fortress: a cart from your Core rolls in with pieces, a mine’s cart tips in its load, then the Wall is collected and upgraded from level 3 to level 4"></video>
+          <figcaption>Your Core sends a cart of pieces, a mine tips in its load, then upgrade the Wall: Lv 3 to Lv 4, a stone curtain.</figcaption>
+        </figure>
+        <div>
+          <p class="leadtxt">Every fight earns Tapz for your Fortress. Its Wall, Ramparts, Gatehouse and Keep open onto rooms where machines mine, saw, smelt and forge while you’re away, and fill the store and the Vault. Come back, collect, and build it up. It works both ways: a stronger Fortress puts battlements on your Keep in fights, and every win builds it faster. Visit a friend’s Fortress, cheer at their gate and leave them a spare piece.</p>
+          <ul class="facts"><li>Six fighters, six elements</li><li>A CPU that learns your tricks</li><li>The War Table</li><li>Light or Dark side</li><li>Live matches and ghost fights</li><li>Arcade ladder and Endless Siege</li><li>Training for every mechanic</li><li>Ten Fortress styles to collect</li><li>Your sign and Animal Spirit</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="test">
+    <div class="wrap">
+      <h2>Join the test</h2>
+      <h3 class="route">On Google Play</h3>
+      <ol class="steps">
+        <li>On your Android phone, join the <a href="https://groups.google.com/g/nttd-testers" rel="noopener">NTTD tester group</a> with the Google account your phone uses.</li>
+        <li>Open the <a href="https://play.google.com/apps/testing/com.yomiyokai.nttd" rel="noopener">tester sign-up page</a> and tap Become a tester.</li>
+        <li>Install <a href="https://play.google.com/store/apps/details?id=com.yomiyokai.nttd" rel="noopener">NTTD from the Play Store</a>. From then on the Play Store keeps it updated.</li>
+        <li>Stay signed up and play now and then: Google needs testers for 14 days in a row before NTTD can go public.</li>
+      </ol>
+      <h3 class="route">Or install the APK</h3>
+      <ol class="steps">
+        <li>Tap <a href="https://github.com/coldsouthstar/NTTD-builds/releases/latest/download/NTTD.apk">Download for Android</a>, then open the file. Only get the APK from this link, never from a copy someone sends you.</li>
+        <li>For extra safety, let your phone check it first. When Play Protect asks, tap <b>Scan app</b> and wait for the result. It may also say it doesn't recognise the developer, because NTTD is new; once the scan is clean, tap Install anyway.</li>
+        <li>Use one version or the other: they're signed differently, so to switch, uninstall the one you have first.</li>
+      </ol>
+      <p class="note" style="margin-top:18px">Found a bug or have an idea? Tell us in the <a href="https://discord.gg/HuXFx2wzc4" rel="noopener">NTTD Discord</a>, or email <a href="mailto:fullfruntall@yomiyokai.com">fullfruntall@yomiyokai.com</a>.</p>
+      <p class="note" style="margin-top:18px">NTTD flashes and shakes. Read the <a href="safety.html">health and safety notes</a> before you play.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>NTTD is made by Yomi Yokai, an independent developer in the UK.</span>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete your account</a><a href="safety.html">Health and safety</a><a href="https://discord.gg/HuXFx2wzc4" rel="noopener">Discord</a><a href="mailto:fullfruntall@yomiyokai.com">Contact</a></nav>
+  </div>
+</footer>
+
+<script>
+// The Nine Count, playable: race the CPU. Tap 1 to start (the CPU starts with you), then 2 to 9 in order.
+// Win and the CPU gets about 12% faster; lose and you try the same level again. A wrong box costs 0.3 s.
+(() => {
+  const grid = document.getElementById('grid'), wrapEl = document.getElementById('count'), msg = document.getElementById('countMsg'),
+    cpuPips = document.getElementById('cpuPips'), youPips = document.getElementById('youPips'), lvlName = document.getElementById('lvlName'),
+    bestEl = document.getElementById('countBest');
+  const PLAY = 'https://play.google.com/store/apps/details?id=com.yomiyokai.nttd';
+  const store = (k, v) => { try { if (v === undefined) return +localStorage.getItem(k) || 0; localStorage.setItem(k, v); } catch (e) { return 0; } };
+  let level = Math.max(1, store('nttd.site.level')), best = store('nttd.site.best'), wins = 0;
+  let next = 1, t0 = 0, raf = 0, over = false;
+  const pace = (l) => Math.max(1.5, 4.5 * Math.pow(0.88, l - 1));          // seconds for the CPU's full count
+  const tier = (l) => (l <= 2 ? 'Easy' : l <= 5 ? 'Normal' : l <= 8 ? 'Hard' : 'NTTD');
+  const pips = (el) => { el.innerHTML = '<i></i>'.repeat(9); return el.children; };
+  const cpuI = pips(cpuPips), youI = pips(youPips);
+  const fill = (I, n) => { for (let k = 0; k < 9; k++) I[k].classList.toggle('on', k < n); };
+  function label() {
+    lvlName.textContent = `Level ${level} · ${tier(level)}`;
+    lvlName.classList.toggle('record', level > 1 && level >= best);
+    bestEl.textContent = best ? `Best: Level ${best}` : '';
+  }
+  function deal() {
+    const n = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+    for (let i = 8; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [n[i], n[j]] = [n[j], n[i]]; }
+    grid.innerHTML = n.map(v => `<button class="box" type="button" data-n="${v}" aria-label="Box ${v}">${v}</button>`).join('');
+    next = 1; t0 = 0; over = false; wrapEl.classList.remove('done', 'lost');
+    fill(cpuI, 0); fill(youI, 0); label();
+  }
+  function tick() {                                                        // the CPU's count, one pip at a time
+    if (over) return;
+    const t = (performance.now() - t0) / 1000, p = pace(level), n = Math.min(9, Math.floor(t / p * 9 + 0.0001));
+    fill(cpuI, n);
+    if (n >= 9) return end(false, t);
+    raf = requestAnimationFrame(tick);
+  }
+  function end(won, t) {
+    over = true; cancelAnimationFrame(raf);
+    const p = pace(level);
+    if (won) {
+      wins++; level++; if (level - 1 > best) { best = level - 1; store('nttd.site.best', best); }
+      store('nttd.site.level', level);
+      wrapEl.classList.add('done');
+      msg.innerHTML = `You ${t.toFixed(2)} s · CPU ${p.toFixed(2)} s. <b>You win.</b> Level ${level} next.` + (wins >= 3 || level > 5 ? ` <a href="${PLAY}" rel="noopener">Now do it in a real fight</a>.` : '');
+      if (navigator.vibrate) navigator.vibrate([30, 40, 80]);
+    } else {
+      wrapEl.classList.add('lost');
+      msg.textContent = `The CPU finished in ${p.toFixed(2)} s. You were on ${next - 1} of 9. Go again.`;
+      if (navigator.vibrate) navigator.vibrate(60);
+    }
+    setTimeout(deal, won ? 1600 : 1800);
+  }
+  grid.addEventListener('click', (e) => {
+    const b = e.target.closest('.box'); if (!b || b.classList.contains('hit') || over) return;
+    if (+b.dataset.n === next) {
+      if (next === 1) { t0 = performance.now(); raf = requestAnimationFrame(tick); }
+      b.classList.add('hit'); b.setAttribute('aria-label', `Box ${next}, broken`);
+      if (navigator.vibrate) navigator.vibrate(12);
+      fill(youI, next);
+      if (++next > 9) end(true, (performance.now() - t0) / 1000);
+      else msg.textContent = `Next: ${next}`;
+    } else {
+      b.classList.remove('miss'); void b.offsetWidth; b.classList.add('miss');
+      if (next > 1) { t0 -= 300; msg.textContent = `Wrong box: +0.3 s. Find ${next}.`; }   // a slip costs time, like in a fight
+      else msg.textContent = 'Tap 1 to start.';
+    }
+  });
+  deal();
+})();
+// every clip: a Pause / Play button and a Replay button under it (the clips autoplay muted and loop; with reduced motion they wait for Play)
+(() => {
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.reel video').forEach((v) => {
+    const bar = document.createElement('div');
+    bar.className = 'vctl';
+    bar.innerHTML = '<button type="button" data-v="pp"></button><button type="button" data-v="re">Replay</button>';
+    v.after(bar);
+    const pp = bar.querySelector('[data-v=pp]'),
+      sync = () => { pp.textContent = v.paused ? 'Play' : 'Pause'; pp.setAttribute('aria-label', (v.paused ? 'Play ' : 'Pause ') + 'the clip'); };
+    bar.querySelector('[data-v=re]').setAttribute('aria-label', 'Replay the clip from the start');
+    if (calm) { v.removeAttribute('autoplay'); v.pause(); }
+    pp.addEventListener('click', () => (v.paused ? v.play() : v.pause()));
+    bar.querySelector('[data-v=re]').addEventListener('click', () => { v.currentTime = 0; v.play(); });
+    v.addEventListener('play', sync);
+    v.addEventListener('pause', sync);
+    sync();
+  });
+})();
+// phones: the app first (the browser version is there, second); computers: the browser version first
+(() => {
+  const phone = matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches;
+  const web = document.getElementById('playWeb'), test = document.getElementById('playTest');
+  if (phone) {
+    web.classList.add('alt');
+    web.textContent = 'Or try it in your browser';
+    test.after(web);
+  } else test.classList.add('alt');
+})();
+</script>
+</body>
+</html>
